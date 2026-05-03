@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Headline Help for Journalism Students</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #AFC4C6;
+      color: #000000;
+    }
+
+    header {
+      background-color: #2F5D62;
+      color: #FFFFFF;
+      padding: 50px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    main {
+      width: 750px;
+      margin: 40px auto;
+      background-color: #FFFFFF;
+      padding: 35px;
+      border-radius: 12px;
+    }
+
+    h2 {
+      color: #2F5D62;
+      border-bottom: 3px solid #D96C06;
+      padding-bottom: 8px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    .info-box {
+      background-color: #F2C29A;
+      padding: 20px;
+      border-left: 10px solid #D96C06;
+      margin: 25px 0;
+    }
+
+    .step {
+      background-color: #AFC4C6;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    .step h3 {
+      margin-top: 0;
+      color: #2F5D62;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 15px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      margin-top: 15px;
+      border: none;
+    }
+
+    a {
+      color: #D96C06;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #2F5D62;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>How to Write a Strong Headline</h1>
+    <p>A simple guide for journalism students</p>
+  </header>
+
+  <main>
+
+    <h2>Overview</h2>
+    <p>
+      Headlines are one of the most important parts of journalism because they are usually the first thing a reader sees. A strong headline should be clear, accurate, and interesting without being misleading. This guide breaks down simple steps to help you write headlines that grab attention and match your story.
+    </p>
+
+    <div class="info-box">
+      <h2>Things You’ll Need</h2>
+      <ul>
+        <li>A finished article or idea</li>
+        <li>Notebook or Google Docs</li>
+        <li>Understanding of the main point</li>
+        <li>Multiple headline drafts</li>
+        <li>Time to revise</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <h3>1. Read the full story</h3>
+      <p>Make sure you fully understand the article before writing a headline. This helps you focus on what actually matters.</p>
+    </div>
+
+    <div class="step">
+      <h3>2. Identify the main idea</h3>
+      <p>Think about what the reader needs to know first. Focus on the most important part of the story.</p>
+    </div>
+
+    <div class="step">
+      <h3>3. Keep it short</h3>
+      <p>Headlines should be quick and easy to read. Avoid adding unnecessary words.</p>
+    </div>
+
+    <div class="step">
+      <h3>4. Use strong verbs</h3>
+      <p>Action words make headlines more engaging and direct.</p>
+    </div>
+
+    <div class="step">
+      <h3>5. Stay accurate</h3>
+      <p>Do not exaggerate or mislead readers. The headline should match the story.</p>
+    </div>
+
+    <div class="step">
+      <h3>6. Write multiple versions</h3>
+      <p>Try a few different headlines and compare them to find the strongest one.</p>
+    </div>
+
+    <div class="step">
+      <h3>7. Review and edit</h3>
+      <p>Check for clarity, tone, and correctness before finalizing your headline.</p>
+
+      <!-- Replace with your edited Flickr embed code -->
+      <a data-flickr-embed="true" href="YOUR-FLICKR-LINK-HERE" title="Headline Writing">
+        <img src="YOUR-FLICKR-IMAGE-LINK-HERE" width="%" height="%" alt="Headline Writing">
+      </a>
+    </div>
+
+    <h2>Watch and Learn</h2>
+
+    <!-- Replace with your YouTube embed code -->
+    <iframe src="https://www.youtube.com/embed/9m6QX6VZpXQ" allowfullscreen></iframe>
+
+    <h2>Sources</h2>
+    <p>
+      <a href="https://www.wikihow.com/Write-a-Newspaper-Headline">WikiHow: Writing Headlines</a><br>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML Reference</a><br>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS Reference</a>
+    </p>
+
+  </main>
+
+  <footer>
+    JOUR108 Project | Headline Writing Guide
+  </footer>
+
+</body>
+</html>
